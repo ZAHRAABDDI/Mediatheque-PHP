@@ -233,3 +233,9 @@ VALUES
     ('2026-10-15', '2026-10-29', '2026-11-02', 6, 8),
     ('2026-11-10', '2026-11-24', '2026-11-20', 8, 11),
     ('2026-12-02', '2026-12-16', '2026-12-12', 10, 17);
+
+      -- Insérer users
+    INSERT INTO users
+      (username,password)
+      VALUES
+      ('zahra','$2y$10$xgpffg8KQaFdkK7rbTF0he1q85NLmOBOMTmeQzjZFY6B9m9Aqgp4a');

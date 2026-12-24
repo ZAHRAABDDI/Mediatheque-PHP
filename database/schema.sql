@@ -92,3 +92,12 @@ CREATE TABLE ouvrage_categorie (
     -- Empêcher la suppression d'une catégorie liée à un ouvrage
     FOREIGN KEY (id_categorie) REFERENCES categories(id_categorie) ON DELETE RESTRICT
 );
+
+-- Création de la table users
+CREATE table users (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL
+);
+
+
