@@ -1,4 +1,2 @@
 .env
-/config/database.local.php
 *.log
-/vendor/
