@@ -28,3 +28,7 @@ try {
     error_log("Erreur de connexion à la base de données : " . $e->getMessage());
     die("Impossible de se connecter à la base de données");
 }
+
+function e(mixed $value): string {
+    return htmlspecialchars((string) $value, ENT_QUOTES, 'UTF-8');
+}

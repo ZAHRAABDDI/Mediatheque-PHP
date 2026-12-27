@@ -23,23 +23,26 @@ $username = $_SESSION['username'];
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Accueil - Espace Membre</title>
-    <!-- CDN Tailwind CSS : évite d'écrire du CSS personnalisé pendant le live coding -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/tailwind-config.js"></script>
 </head>
-<body class="bg-gray-100 min-h-screen flex items-center justify-center">
-    <div class="bg-white p-8 rounded-lg shadow-md text-center w-96">
+<body class="bg-cream min-h-screen flex items-center justify-center p-4"> 
+    <div class="bg-white p-4 sm:p-8 rounded-lg shadow-md text-center w-full max-w-sm">
         <!-- htmlspecialchars() évite l'exécution de code HTML/JS malveillant (faille XSS) -->
-        <h1 class="text-2xl font-bold text-green-600 mb-3">
+        <h1 class="text-2xl font-bold text-primary mb-3">
             Bienvenue, <?= htmlspecialchars($username) ?> !
         </h1>
 
         <p class="text-gray-600 mb-6">
-            Vous êtes connecté avec succès à l'application PHP + PDO + MySQL.
+                Bienvenue dans votre espace de gestion de la médiathèque.
         </p>
-
+        <a href="catalogue.php" class="block bg-secondary text-white px-5 py-2 rounded-lg hover:bg-primary font-medium mb-3">
+            Consulter le catalogue
+        </a>
         <!-- Lien vers logout.php pour détruire la session -->
-        <a href="logout.php" class="inline-block bg-red-600 text-white px-5 py-2 rounded hover:bg-red-700 font-medium">
+        <a href="logout.php" class="block border border-primary text-primary px-5 py-2 rounded-lg hover:bg-accent font-medium">
             Se déconnecter
         </a>
     </div>

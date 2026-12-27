@@ -49,3 +49,19 @@ Ouvrir Laragon et démarrer le service MySQL.
 - Protection des pages privées.
 - Déconnexion sécurisée.
 - Affichage des messages d'erreur.
+
+### US-02 — Consulter et rechercher le catalogue
+
+- Consultation des ouvrages depuis la base via PDO.
+- Utilisation des requêtes préparées.
+- Affichage des ouvrages et de leurs catégories.
+- Utilisation des jointures LEFT JOIN et GROUP_CONCAT().
+- Recherche par titre ou auteur avec $_GET.
+- Validation et nettoyage des données saisies.
+- Sécurisation de l'affichage avec htmlspecialchars().
+- Affichage d'un message en l'absence de résultats.
+- Protection du catalogue par session.
+- Interface responsive avec Tailwind CSS.
+- Affichage sous forme de tableau sur ordinateur
+  et de cartes sur mobile et tablette.
+- Navigation entre l'accueil et le catalogue.
